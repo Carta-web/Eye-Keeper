@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="iris" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#5B82FF"/>
+      <stop offset="1" stop-color="#2F5BFF"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="#FFFFFF"/>
+  <!-- a soft, rounded eye -->
+  <path d="M70 256C118 164 194 132 256 132S394 164 442 256C394 348 318 380 256 380S118 348 70 256Z"
+        fill="#EEF3FF" stroke="#2F5BFF" stroke-width="22" stroke-linejoin="round"/>
+  <!-- clock as the iris, with a soft glow ring -->
+  <circle cx="256" cy="256" r="100" fill="#2F5BFF" opacity="0.14"/>
+  <circle cx="256" cy="256" r="86" fill="url(#iris)"/>
+  <circle cx="256" cy="256" r="86" fill="none" stroke="#BFD0FF" stroke-width="6"/>
+  <g stroke="#FFFFFF" stroke-linecap="round">
+    <g stroke-width="7" opacity="0.9">
+      <line x1="256" y1="184" x2="256" y2="196"/>
+      <line x1="328" y1="256" x2="316" y2="256"/>
+      <line x1="256" y1="328" x2="256" y2="316"/>
+      <line x1="184" y1="256" x2="196" y2="256"/>
+    </g>
+    <line x1="256" y1="256" x2="256" y2="208" stroke-width="12"/>
+    <line x1="256" y1="256" x2="292" y2="271" stroke-width="12"/>
+  </g>
+  <circle cx="256" cy="256" r="10" fill="#FFFFFF"/>
+</svg>
